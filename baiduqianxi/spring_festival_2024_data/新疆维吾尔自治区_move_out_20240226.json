@@ -1,0 +1,124 @@
+{
+  "list": [
+    {
+      "province_name": "甘肃省",
+      "value": 20
+    },
+    {
+      "province_name": "陕西省",
+      "value": 10.3
+    },
+    {
+      "province_name": "四川省",
+      "value": 8.69
+    },
+    {
+      "province_name": "河南省",
+      "value": 7.25
+    },
+    {
+      "province_name": "北京市",
+      "value": 5.48
+    },
+    {
+      "province_name": "江苏省",
+      "value": 4.37
+    },
+    {
+      "province_name": "广东省",
+      "value": 3.8
+    },
+    {
+      "province_name": "山东省",
+      "value": 3.61
+    },
+    {
+      "province_name": "重庆市",
+      "value": 3.43
+    },
+    {
+      "province_name": "内蒙古自治区",
+      "value": 2.99
+    },
+    {
+      "province_name": "湖北省",
+      "value": 2.88
+    },
+    {
+      "province_name": "上海市",
+      "value": 2.78
+    },
+    {
+      "province_name": "青海省",
+      "value": 2.6
+    },
+    {
+      "province_name": "浙江省",
+      "value": 2.4
+    },
+    {
+      "province_name": "天津市",
+      "value": 2.3
+    },
+    {
+      "province_name": "湖南省",
+      "value": 2.29
+    },
+    {
+      "province_name": "河北省",
+      "value": 2.24
+    },
+    {
+      "province_name": "辽宁省",
+      "value": 1.57
+    },
+    {
+      "province_name": "福建省",
+      "value": 1.45
+    },
+    {
+      "province_name": "安徽省",
+      "value": 1.43
+    },
+    {
+      "province_name": "山西省",
+      "value": 1.19
+    },
+    {
+      "province_name": "宁夏回族自治区",
+      "value": 1.18
+    },
+    {
+      "province_name": "云南省",
+      "value": 1.18
+    },
+    {
+      "province_name": "海南省",
+      "value": 1.18
+    },
+    {
+      "province_name": "江西省",
+      "value": 0.94
+    },
+    {
+      "province_name": "吉林省",
+      "value": 0.82
+    },
+    {
+      "province_name": "广西壮族自治区",
+      "value": 0.5
+    },
+    {
+      "province_name": "贵州省",
+      "value": 0.45
+    },
+    {
+      "province_name": "黑龙江省",
+      "value": 0.41
+    },
+    {
+      "province_name": "西藏自治区",
+      "value": 0.1
+    }
+  ]
+}

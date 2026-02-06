@@ -1,0 +1,120 @@
+{
+  "list": [
+    {
+      "province_name": "辽宁省",
+      "value": 16.1
+    },
+    {
+      "province_name": "北京市",
+      "value": 14.59
+    },
+    {
+      "province_name": "河北省",
+      "value": 13.29
+    },
+    {
+      "province_name": "陕西省",
+      "value": 9.68
+    },
+    {
+      "province_name": "山西省",
+      "value": 9.47
+    },
+    {
+      "province_name": "黑龙江省",
+      "value": 7.79
+    },
+    {
+      "province_name": "吉林省",
+      "value": 6.59
+    },
+    {
+      "province_name": "宁夏回族自治区",
+      "value": 4.9
+    },
+    {
+      "province_name": "天津市",
+      "value": 4.26
+    },
+    {
+      "province_name": "山东省",
+      "value": 2.86
+    },
+    {
+      "province_name": "甘肃省",
+      "value": 1.5
+    },
+    {
+      "province_name": "江苏省",
+      "value": 1.33
+    },
+    {
+      "province_name": "河南省",
+      "value": 1.03
+    },
+    {
+      "province_name": "广东省",
+      "value": 0.97
+    },
+    {
+      "province_name": "上海市",
+      "value": 0.89
+    },
+    {
+      "province_name": "浙江省",
+      "value": 0.76
+    },
+    {
+      "province_name": "四川省",
+      "value": 0.74
+    },
+    {
+      "province_name": "湖北省",
+      "value": 0.51
+    },
+    {
+      "province_name": "重庆市",
+      "value": 0.4
+    },
+    {
+      "province_name": "安徽省",
+      "value": 0.36
+    },
+    {
+      "province_name": "海南省",
+      "value": 0.31
+    },
+    {
+      "province_name": "湖南省",
+      "value": 0.28
+    },
+    {
+      "province_name": "云南省",
+      "value": 0.27
+    },
+    {
+      "province_name": "新疆维吾尔自治区",
+      "value": 0.22
+    },
+    {
+      "province_name": "福建省",
+      "value": 0.19
+    },
+    {
+      "province_name": "江西省",
+      "value": 0.16
+    },
+    {
+      "province_name": "青海省",
+      "value": 0.15
+    },
+    {
+      "province_name": "广西壮族自治区",
+      "value": 0.12
+    },
+    {
+      "province_name": "贵州省",
+      "value": 0.12
+    }
+  ]
+}

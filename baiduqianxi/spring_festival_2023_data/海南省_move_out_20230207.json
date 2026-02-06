@@ -1,0 +1,124 @@
+{
+  "list": [
+    {
+      "province_name": "广东省",
+      "value": 25.43
+    },
+    {
+      "province_name": "北京市",
+      "value": 9.86
+    },
+    {
+      "province_name": "四川省",
+      "value": 6.9
+    },
+    {
+      "province_name": "广西壮族自治区",
+      "value": 6.38
+    },
+    {
+      "province_name": "河北省",
+      "value": 4.22
+    },
+    {
+      "province_name": "上海市",
+      "value": 3.61
+    },
+    {
+      "province_name": "黑龙江省",
+      "value": 3.5
+    },
+    {
+      "province_name": "河南省",
+      "value": 3.3
+    },
+    {
+      "province_name": "湖南省",
+      "value": 3.11
+    },
+    {
+      "province_name": "浙江省",
+      "value": 2.89
+    },
+    {
+      "province_name": "重庆市",
+      "value": 2.73
+    },
+    {
+      "province_name": "贵州省",
+      "value": 2.45
+    },
+    {
+      "province_name": "山西省",
+      "value": 2.37
+    },
+    {
+      "province_name": "陕西省",
+      "value": 2.37
+    },
+    {
+      "province_name": "山东省",
+      "value": 2.29
+    },
+    {
+      "province_name": "江苏省",
+      "value": 2.25
+    },
+    {
+      "province_name": "吉林省",
+      "value": 2.2
+    },
+    {
+      "province_name": "辽宁省",
+      "value": 2.15
+    },
+    {
+      "province_name": "湖北省",
+      "value": 2.03
+    },
+    {
+      "province_name": "内蒙古自治区",
+      "value": 1.59
+    },
+    {
+      "province_name": "云南省",
+      "value": 1.41
+    },
+    {
+      "province_name": "江西省",
+      "value": 1.16
+    },
+    {
+      "province_name": "天津市",
+      "value": 1.11
+    },
+    {
+      "province_name": "新疆维吾尔自治区",
+      "value": 1.04
+    },
+    {
+      "province_name": "福建省",
+      "value": 1.04
+    },
+    {
+      "province_name": "甘肃省",
+      "value": 0.83
+    },
+    {
+      "province_name": "安徽省",
+      "value": 0.82
+    },
+    {
+      "province_name": "宁夏回族自治区",
+      "value": 0.33
+    },
+    {
+      "province_name": "青海省",
+      "value": 0.3
+    },
+    {
+      "province_name": "西藏自治区",
+      "value": 0.02
+    }
+  ]
+}

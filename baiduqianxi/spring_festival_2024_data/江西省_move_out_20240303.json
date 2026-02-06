@@ -1,0 +1,124 @@
+{
+  "list": [
+    {
+      "province_name": "浙江省",
+      "value": 24.03
+    },
+    {
+      "province_name": "广东省",
+      "value": 22.16
+    },
+    {
+      "province_name": "湖南省",
+      "value": 10.84
+    },
+    {
+      "province_name": "福建省",
+      "value": 9.25
+    },
+    {
+      "province_name": "湖北省",
+      "value": 7.49
+    },
+    {
+      "province_name": "江苏省",
+      "value": 4.26
+    },
+    {
+      "province_name": "上海市",
+      "value": 4.15
+    },
+    {
+      "province_name": "安徽省",
+      "value": 4.12
+    },
+    {
+      "province_name": "广西壮族自治区",
+      "value": 1.5
+    },
+    {
+      "province_name": "北京市",
+      "value": 1.37
+    },
+    {
+      "province_name": "河南省",
+      "value": 1.36
+    },
+    {
+      "province_name": "山东省",
+      "value": 1.25
+    },
+    {
+      "province_name": "四川省",
+      "value": 1
+    },
+    {
+      "province_name": "河北省",
+      "value": 0.89
+    },
+    {
+      "province_name": "云南省",
+      "value": 0.82
+    },
+    {
+      "province_name": "陕西省",
+      "value": 0.75
+    },
+    {
+      "province_name": "贵州省",
+      "value": 0.72
+    },
+    {
+      "province_name": "重庆市",
+      "value": 0.6
+    },
+    {
+      "province_name": "海南省",
+      "value": 0.56
+    },
+    {
+      "province_name": "天津市",
+      "value": 0.52
+    },
+    {
+      "province_name": "黑龙江省",
+      "value": 0.47
+    },
+    {
+      "province_name": "吉林省",
+      "value": 0.37
+    },
+    {
+      "province_name": "辽宁省",
+      "value": 0.36
+    },
+    {
+      "province_name": "山西省",
+      "value": 0.32
+    },
+    {
+      "province_name": "甘肃省",
+      "value": 0.26
+    },
+    {
+      "province_name": "内蒙古自治区",
+      "value": 0.15
+    },
+    {
+      "province_name": "新疆维吾尔自治区",
+      "value": 0.12
+    },
+    {
+      "province_name": "青海省",
+      "value": 0.06
+    },
+    {
+      "province_name": "宁夏回族自治区",
+      "value": 0.03
+    },
+    {
+      "province_name": "西藏自治区",
+      "value": 0.01
+    }
+  ]
+}
