@@ -1,4 +1,4 @@
-# G_SIM: Generalized Spatial Interaction Models
+# G_SLX_SIM: Generalized Spatial Lag Interaction Models
 
 这是一个基于隐变量贝叶斯模型和变分推断的广义空间交互模型项目，专门用于分析和建模空间迁移流数据。项目实现了多种空间计量经济学模型，包括SIM、SLX和广义SLX模型。
 
